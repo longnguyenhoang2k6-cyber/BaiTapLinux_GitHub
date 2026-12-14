@@ -1,0 +1,48 @@
+========== BAO CAO HE THONG ==========
+Thoi gian: Mon Dec 14 15:27:29 +07 2026
+Ten may: LONG
+Kernel: 6.18.58.1-microsoft-standard-WSL2
+
+========== THONG TIN RAM ==========
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       583Mi        10Gi       4.1Mi       319Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
+
+========== DUNG LUONG O DIA ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.8G  954G   1% /
+
+========== SO LUONG TIEN TRINH ==========
+Tong so tien trinh: 36
+
+========== TOP 5 TIEN TRINH SU DUNG RAM ==========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         271  0.0  0.2 123460 32720 ?        Ssl  14:36   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         179  0.0  0.2  44096 29816 ?        Ss   14:36   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        6005  0.0  0.1  66936 17796 ?        S<s  14:47   0:00 /usr/lib/systemd/systemd-journald
+root       11635  0.0  0.1 1866288 15668 ?       Ssl  15:19   0:00 /usr/libexec/wsl-pro-service
+root           1  0.2  0.1  24624 12936 ?        Ss   14:36   0:06 /usr/lib/systemd/systemd --system --deserialize=10
+========== BAO CAO HE THONG ==========
+Thoi gian: Mon Dec 14 15:35:46 +07 2026
+Ten may: LONG
+Kernel: 6.18.58.1-microsoft-standard-WSL2
+
+========== THONG TIN RAM ==========
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       576Mi        10Gi       4.1Mi       319Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
+
+========== DUNG LUONG O DIA ==========
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.8G  954G   1% /
+
+========== SO LUONG TIEN TRINH ==========
+Tong so tien trinh: 35
+
+========== TOP 5 TIEN TRINH SU DUNG RAM ==========
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         271  0.0  0.2 123460 32720 ?        Ssl  14:36   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         179  0.0  0.2  44096 29816 ?        Ss   14:36   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        6005  0.0  0.1  66936 17796 ?        S<s  14:47   0:00 /usr/lib/systemd/systemd-journald
+root           1  0.1  0.1  24624 12936 ?        Ss   14:36   0:06 /usr/lib/systemd/systemd --system --deserialize=10
+_chrony      307  0.0  0.0  23856 11312 ?        S    14:36   0:00 /usr/sbin/chronyd -n -F 1 -x
