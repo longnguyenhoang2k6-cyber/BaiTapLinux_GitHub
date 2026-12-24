@@ -72,4 +72,3 @@ Chương trình xử lý cả trường hợp `a = 0`, phương trình vô nghi�
 - [Bài thực hành Ubuntu/Linux — Đề 1](./)
 - [Bài thực hành Ubuntu/Linux — Đề 2](./bai2/README.md)
 
-Đề 2 được lưu riêng trong thư mục `bai2/`, không ghi đè nội dung của đề 1.
