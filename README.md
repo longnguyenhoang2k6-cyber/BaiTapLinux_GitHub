@@ -22,36 +22,46 @@ tensv_masv/
     └── ptbac2.py
 ```
 
-> Dữ liệu khóa học trong repository là dữ liệu mẫu vì đề bài không cung cấp bộ dữ liệu cụ thể. Thay bằng dữ liệu giảng viên giao nếu có.
+> Dữ liệu khóa học trong repository là dữ liệu mẫu vì đề bài không cung cấp bộ dữ liệu cụ thể. Thay bằng dữ liệu giảng viên giao nếu có. Đổi `tensv_masv` thành tên/mã sinh viên của bạn khi làm bài thật.
 
-## Cách chạy
-
-Trên Ubuntu, mở Terminal và chạy:
+## Câu 1 — Tạo cây thư mục
 
 ```bash
-# Câu 1: tạo cây thư mục (thay tensv_masv bằng tên/mã sinh viên)
 mkdir -p ~/tensv_masv/khoahoc/{KH1,KH2}
 mkdir -p ~/tensv_masv/Ngonngu/{shell,python}
 mkdir -p ~/tensv_masv/data
+```
 
-# Câu 2: tạo các file kết quả từ khoahoc.csv
-cd ~/tensv_masv/data
+## Câu 2 — Xử lý CSV
+
+Trong thư mục `~/tensv_masv/data`:
+
+```bash
 awk -F',' 'BEGIN {OFS=","} {print $2,$4}' khoahoc.csv > hocphi.csv
 tail -n 3 khoahoc.csv > cuoikhoa.csv
+```
 
-# Câu 3: nối dữ liệu, giữ một dòng tiêu đề
-{ head -n 1 khoahoc.csv; tail -n +2 khoahoc.csv; cat khoahoc1.csv; } > khoahoc2.csv
+## Câu 3 — Nối hai file CSV
 
-# Câu 4: cấp quyền và chạy shell script
+Nối toàn bộ nội dung khoahoc1.csv trước, sau đó là khoahoc.csv:
+
+```bash
+cat khoahoc1.csv khoahoc.csv > khoahoc2.csv
+```
+
+## Câu 4 — Đếm khóa học có học phí trên 1.000.000 VND
+
+```bash
 chmod +x demhocphi.sh
 ./demhocphi.sh
+``
 
-# Câu 5: chạy chương trình Python
+Shell script tự xác định thư mục chứa nó và đọc file `khoahoc.csv` cùng thư mục.
+
+## Câu 5 — Giải phương trình bậc hai
+
+```bash
 python3 ptbac2.py
 ```
 
-## Ghi chú
-
-- `awk -F','` đọc CSV phân tách bằng dấu phẩy.
-- `NR>1` bỏ qua dòng tiêu đề khi đếm.
-- Shell script và Python dùng đường dẫn tương đối tới thư mục dữ liệu để dễ di chuyển repository.
+Chương trình xử lý cả trường hợp `a = 0`, phương trình vô nghiệm, nghiệm kép và hai nghiệm phân biệt.
