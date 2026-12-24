@@ -5,7 +5,7 @@ Bài giải gồm 5 câu: tạo cây thư mục, xử lý CSV, nối CSV, viết
 ## Cấu trúc
 
 ```text
-bai1/
+tensv_masv/
 ├── khoahoc/
 │   ├── KH1/
 │   └── KH2/
@@ -22,19 +22,19 @@ bai1/
     └── ptbac2.py
 ```
 
-> Dữ liệu khóa học trong repository là dữ liệu mẫu vì đề bài không cung cấp bộ dữ liệu cụ thể. Thay bằng dữ liệu giảng viên giao nếu có. Đổi `bai1` thành tên/mã sinh viên của bạn khi làm bài thật.
+> Dữ liệu khóa học trong repository là dữ liệu mẫu vì đề bài không cung cấp bộ dữ liệu cụ thể. Thay bằng dữ liệu giảng viên giao nếu có. Đổi `tensv_masv` thành tên/mã sinh viên của bạn khi làm bài thật.
 
 ## Câu 1 — Tạo cây thư mục
 
 ```bash
-mkdir -p ~/bai1/khoahoc/{KH1,KH2}
-mkdir -p ~/bai1/Ngonngu/{shell,python}
-mkdir -p ~/bai1/data
+mkdir -p ~/tensv_masv/khoahoc/{KH1,KH2}
+mkdir -p ~/tensv_masv/Ngonngu/{shell,python}
+mkdir -p ~/tensv_masv/data
 ```
 
 ## Câu 2 — Xử lý CSV
 
-Trong thư mục `~/bai1/data`:
+Trong thư mục `~/tensv_masv/data`:
 
 ```bash
 awk -F',' 'BEGIN {OFS=","} {print $2,$4}' khoahoc.csv > hocphi.csv
