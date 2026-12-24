@@ -1,6 +1,5 @@
 # Bài thực hành Ubuntu/Linux — Đề 2
 
-Bộ bài này được lưu riêng trong thư mục `bai2/` để không ghi đè đề trước.
 
 ## Cấu trúc
 
@@ -21,7 +20,6 @@ bai2/
             └── songuyento.py
 ```
 
-Dữ liệu nhân viên là dữ liệu mẫu do đề không cung cấp bảng dữ liệu cụ thể. Hãy thay bằng dữ liệu giảng viên giao nếu có; đổi `tensv_masv` thành tên/mã sinh viên thật trước khi nộp.
 
 ## Câu 1 — Tạo cây thư mục
 
